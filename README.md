@@ -47,3 +47,23 @@ Insert the hat on the raspberry
 Add the side plastic
 
 ![](/image/2026-12-17_15_52_IMG_20261217_155213%20J%20connection.jpg)
+
+# HDMI Keyboard and Mouse
+
+The easiest way to connect is by plugging HDMI cable, USB keyboard and mouse
+
+For headless connection refer to this repository.
+
+https://github.com/OrsoEric/HowTo-Ubuntu-RaspberryPi
+
+# Power On
+
+Upon connection you'll be asked to put user name, password
+
+# Application
+
+For possible application refer to this repository.
+
+Install UV, git clone and run the application
+
+https://github.com/OrsoEric/HowTo-Ubuntu24S-RaspberryPi-Teleoperation
